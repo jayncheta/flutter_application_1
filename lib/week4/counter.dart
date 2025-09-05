@@ -8,7 +8,7 @@ class Counter extends StatefulWidget {
 }
 
 class _CounterState extends State<Counter> {
-  String message = 'sup bro';
+  int count = 0;
 
   @override
   Widget build(BuildContext context) {
@@ -19,14 +19,14 @@ class _CounterState extends State<Counter> {
       ),
       body: Center(
         child: Text(
-          message,
+          'Counter: $count',
           style: TextStyle(fontSize: 22, color: Colors.pink[700]),
         ),
       ),
       floatingActionButton: FloatingActionButton(
         onPressed: () {
           setState(() {
-            message = (message == 'sup bro') ? 'sup me' : 'sup bro';
+            count++;
           });
         },
         child: Icon(Icons.add),
